@@ -1,0 +1,23 @@
+{
+  "name": "siagastroke-telegram-bot",
+  "version": "1.0.0",
+  "description": "SiagaStroke Telegram Bot - Edukasi Gejala dan Faktor Risiko Stroke",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [
+    "telegram-bot",
+    "stroke",
+    "edukasi",
+    "siagastroke"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
